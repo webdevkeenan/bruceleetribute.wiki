@@ -14,5 +14,5 @@ This was a simple project. I used the [FreeCodeCamp](https://tribute-page.freeco
 
 ![Screenshot 2023-08-05 at 23-05-41 FreeCodeCamp Tribute Page](https://github.com/webdevkeenan/bruceleetribute/assets/42125735/3442c4be-6287-4e95-8d2f-41fd127a0b61)
 
-+++ Image Credits: 
+### Image Credits: 
 [Man Chung](https://unsplash.com/photos/wWX7Zex_BQY)
