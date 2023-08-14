@@ -1,4 +1,4 @@
-# Welcome to the bruceleetribute wiki!
+
 
 ## Live Preview
 
